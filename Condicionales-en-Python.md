@@ -22,3 +22,11 @@ __*Sentencia if*__
 4. El código posterior a la sentencia condicional else se ejecuta sí y solo sí la primera parte, del condicional if se evalúa como False. Si tu sentencia en la condicional if se evalúa como True, será ese bloque de código el que se ejecutará y el código que sigue a else no se ejecutará nunca.
 
 __*Cómo funciona elif*__
+
+En vez de decir: "Si la primera condición es verdadera, realiza esto, si no, realiza esto otro", ahora le indicamos al programa, "Si esto no es verdadero, intenta esto otro, y si todas las condiciones fallan en ser verdaderas, entonces haz esto.
+
+elif es lo que buscamos.
+
+__*Conclusión*__
+
+Estos son los principios básicos de los condicionales if,if..else y elif en Python. Dependiendo del contexto, las sentencias condicionales pueden volverse más avanzados y complejos. Las sentencias condicionales pueden ser anidados dentro de otras sentencias condicionales, dependiendo de las características del problema que intentes resolver, y de la lógica detrás de su solución.
